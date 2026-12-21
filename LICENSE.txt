@@ -1,0 +1,33 @@
+Copyright (c) 2026 Riaan van Wyk. All Rights Reserved.
+
+PROPRIETARY LICENSE — NO PERMISSION TO COPY, MODIFY, OR REDISTRIBUTE
+
+1. Ownership
+This software, its source code, documentation, and associated assets are the
+exclusive intellectual property of Riaan van Wyk ("Author"). All copyright and
+intellectual property rights are strictly reserved by the Author.
+
+2. Prohibited Actions
+Without prior express written permission from the Author, you may NOT:
+  a) Copy, reproduce, or duplicate any portion of the source code or assets;
+  b) Modify, adapt, translate, reverse-engineer, or create derivative works
+     based on this software;
+  c) Redistribute, publish, host, sell, rent, lease, or sublicense this
+     software or any modified version of it, in whole or in part, via any
+     medium (including public or private repositories, websites, or packages);
+  d) Claim authorship, remove copyright notices, or present any part of this
+     work as your own.
+
+3. Permitted Viewing & Evaluation
+You are granted a limited, revocable, non-transferable permission solely to
+view the source code on GitHub and execute the unmodified software locally
+for personal, non-commercial evaluation (such as reviewing this project for
+employment or academic assessment).
+
+4. Disclaimer of Warranty
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT
+OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
